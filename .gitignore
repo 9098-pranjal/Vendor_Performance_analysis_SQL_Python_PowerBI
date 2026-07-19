@@ -1,0 +1,7 @@
+# Ignore data
+Data_csv/
+
+# Ignore log files
+Log_file/
+*.log
+
